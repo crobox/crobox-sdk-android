@@ -1,6 +1,6 @@
 [versions]
 androidgradleplugin = "9.5.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 [libraries]
 plugin-androidgradleplugin = { module = "com.android.tools.build:gradle", version.ref = "androidgradleplugin" }
